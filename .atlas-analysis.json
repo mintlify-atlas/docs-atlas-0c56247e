@@ -1,0 +1,106 @@
+{
+  "projectType": "saas",
+  "projectName": "React NestJS Template",
+  "projectDescription": "A full-stack TypeScript template powered by React and NestJS for rapid SaaS application development.",
+  "theme": "mint",
+  "primaryColor": "#e11d48",
+  "lightColor": "#fb7185",
+  "darkColor": "#be123c",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Get Started",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Frontend",
+        "groups": [
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "frontend/architecture",
+              "frontend/routing",
+              "frontend/state-management"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "frontend/components",
+              "frontend/forms",
+              "frontend/styling",
+              "frontend/api-client"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Backend",
+        "groups": [
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "backend/architecture",
+              "backend/authentication",
+              "backend/database"
+            ]
+          },
+          {
+            "group": "API Reference",
+            "pages": [
+              "backend/auth-endpoints",
+              "backend/user-endpoints",
+              "backend/organization-endpoints"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Deployment",
+        "groups": [
+          {
+            "group": "Configuration",
+            "pages": [
+              "deployment/environment-variables",
+              "deployment/database-setup"
+            ]
+          },
+          {
+            "group": "Production",
+            "pages": [
+              "deployment/build",
+              "deployment/hosting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Full-stack TypeScript monorepo with Turborepo",
+    "React frontend with Vite, TailwindCSS, and React Hook Form",
+    "NestJS backend with JWT authentication and Prisma ORM",
+    "User and organization management system",
+    "PostgreSQL database with Prisma migrations",
+    "Ready-to-use authentication flow with secure cookie-based sessions"
+  ],
+  "publicApiSurface": [
+    "POST /auth/signup - Create new user account",
+    "POST /auth/login - Authenticate user and create session",
+    "GET /auth/me - Get current authenticated user",
+    "DELETE /auth/logout - End user session",
+    "Organizations API endpoints",
+    "React components: Button, Input, Form, Modal, Card",
+    "useAuth() hook - Access authentication state",
+    "useOrganization() hook - Manage organization context"
+  ]
+}
